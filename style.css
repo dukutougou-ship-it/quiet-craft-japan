@@ -111,8 +111,12 @@ section p{max-width:640px}
 /* guides: numbered index list, like a project archive */
 .articles{list-style:none;padding:0;margin:56px 0 0;counter-reset:guide;border-bottom:1px solid var(--line)}
 .articles li{counter-increment:guide;border-top:1px solid var(--line);
-  display:grid;grid-template-columns:64px minmax(0,1.25fr) minmax(0,1fr) 40px;
-  gap:12px 32px;align-items:baseline;padding:34px 8px;transition:background .3s ease,padding-left .3s ease}
+  display:grid;grid-template-columns:64px 176px minmax(0,1.25fr) minmax(0,1fr) 40px;
+  gap:12px 32px;align-items:center;padding:28px 8px;transition:background .3s ease,padding-left .3s ease}
+.articles .thumb{display:block;overflow:hidden;background:var(--stone)}
+.articles .thumb img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;
+  transition:transform .8s cubic-bezier(.22,.61,.21,1)}
+.articles li:hover .thumb img{transform:scale(1.04)}
 .articles li::before{content:"0" counter(guide);font-size:11px;letter-spacing:.24em;color:var(--muted)}
 .articles li::after{content:"\2192";font-size:20px;color:var(--accent);text-align:right;
   opacity:0;transform:translateX(-8px);transition:opacity .3s ease,transform .3s ease}
@@ -162,8 +166,8 @@ footer.site a:hover{color:var(--accent-soft)}
 /* ---------- responsive ---------- */
 @media(max-width:1020px){
   .grid{grid-template-columns:repeat(2,1fr)}
-  .articles li{grid-template-columns:48px minmax(0,1fr) 32px}
-  .articles p{grid-column:2}
+  .articles li{grid-template-columns:48px 144px minmax(0,1fr) 32px}
+  .articles p{grid-column:3}
 }
 @media(max-width:680px){
   .tagline{display:none}
@@ -175,9 +179,10 @@ footer.site a:hover{color:var(--accent-soft)}
   .card{min-height:260px}
   .craft-gallery{grid-template-columns:1fr}
   .craft-gallery .craft-wide img{aspect-ratio:4/3}
-  .articles li{grid-template-columns:40px minmax(0,1fr);padding:26px 4px}
+  .articles li{grid-template-columns:32px 104px minmax(0,1fr);gap:10px 18px;padding:22px 4px;align-items:start}
   .articles li::after{display:none}
-  .articles p{grid-column:2}
+  .articles p{grid-column:3}
+  .articles a.title{font-size:20px}
   section.dark p{margin-left:0}
     .note{padding:28px 24px}
 }

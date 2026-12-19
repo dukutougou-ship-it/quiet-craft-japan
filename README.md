@@ -6,8 +6,8 @@ worldwide-shipping shop introductions.
 
 Plain HTML/CSS, no build step. Publish with GitHub Pages (main branch, root).
 
-Cache busting: every page loads `style.css?v=5`. When `style.css` changes,
-bump the version number in all HTML pages (e.g. `?v=6`) so browsers fetch
+Cache busting: every page loads `style.css?v=9`. When `style.css` changes,
+bump the version number in all HTML pages (e.g. `?v=10`) so browsers fetch
 the new stylesheet instead of a cached copy.
 
 Pages: index, about, and five guides (tableware, kitchen knives, everyday
@@ -25,6 +25,29 @@ crafts, ceramics care, gifts that ship worldwide).
 - `craft-shibori.svg` — "Ethnic artisan preparing fabric for shibori on
   floor" by Teona Swift, Pexels photo 6850651, Pexels License:
   https://www.pexels.com/photo/ethnic-artisan-preparing-fabric-for-shibori-on-floor-6850651/
+
+Guide-list thumbnails (all Pexels License, free for commercial use,
+attribution not required; resized/cropped and embedded in SVG wrappers
+the same way):
+
+- `guide-higo.svg` — "Traditional Samurai Sword Ceremony in Osaka" by
+  Noe Garde, Pexels photo 31442831:
+  https://www.pexels.com/photo/traditional-samurai-sword-ceremony-in-osaka-31442831/
+- `guide-wagasa.svg` — "Oiled paper Japanese umbrella" by Ryutaro Tsukata,
+  Pexels photo 6249519:
+  https://www.pexels.com/photo/oiled-paper-japanese-umbrella-6249519/
+- `guide-knives.svg` — "Top View of a Sharp Knife with a Pattern on the
+  Blade" by Sternsteiger Stahlwaren, Pexels photo 16456676:
+  https://www.pexels.com/photo/top-view-of-a-sharp-knife-with-a-pattern-on-the-blade-16456676/
+- `guide-shipping.svg` — "Close-up of Person Packing an Order into a
+  Cardboard Box" by Kampus Production, Pexels photo 7857523:
+  https://www.pexels.com/photo/close-up-of-person-packing-an-order-into-a-cardboard-box-7857523/
+- `guide-gifts.svg` — "Brown Gift Boxes with Red Ribbon", Pexels photo
+  6332412: https://www.pexels.com/photo/brown-gift-boxes-with-red-ribbon-6332412/
+
+The tableware, everyday-crafts and ceramics-care guide thumbnails reuse
+`craft-ceramics.svg`, `craft-shibori.svg` and `craft-pottery-shelf.svg`
+above.
 
 Craft photos were resized/recompressed and embedded in SVG wrappers
 because the GitHub connector only pushes UTF-8 text files.
