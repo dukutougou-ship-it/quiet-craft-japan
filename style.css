@@ -98,6 +98,19 @@ section p{max-width:640px}
 .card h3{font-size:13px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;margin:0 0 10px}
 .card p{color:var(--muted);font-size:14.5px;line-height:1.75;margin:0;max-width:34ch}
 
+/* craft photography: large images, quiet captions */
+.craft-gallery{display:grid;grid-template-columns:1fr 1fr;gap:2px;margin-top:56px}
+.craft-gallery figure{margin:0;position:relative;overflow:hidden;background:var(--stone)}
+.craft-gallery img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;
+  transition:transform .8s cubic-bezier(.22,.61,.21,1)}
+.craft-gallery figure:hover img{transform:scale(1.03)}
+.craft-gallery .craft-wide{grid-column:1/-1}
+.craft-gallery .craft-wide img{aspect-ratio:16/8;object-position:center 58%}
+.craft-gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 28px 20px;
+  color:#faf7ef;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;
+  background:linear-gradient(to top,rgba(16,14,10,.62),rgba(16,14,10,0))}
+.photo-credit{margin-top:18px;color:var(--muted);font-size:12px;letter-spacing:.04em}
+
 /* guides: numbered index list, like a project archive */
 .articles{list-style:none;padding:0;margin:56px 0 0;counter-reset:guide;border-bottom:1px solid var(--line)}
 .articles li{counter-increment:guide;border-top:1px solid var(--line);
@@ -168,6 +181,8 @@ footer.site a:hover{color:var(--accent-soft)}
   .hero-meta{grid-template-columns:1fr;gap:14px}
   .grid{grid-template-columns:1fr}
   .card{min-height:260px}
+  .craft-gallery{grid-template-columns:1fr}
+  .craft-gallery .craft-wide img{aspect-ratio:4/3}
   .articles li{grid-template-columns:40px minmax(0,1fr);padding:26px 4px}
   .articles li::after{display:none}
   .articles p{grid-column:2}
