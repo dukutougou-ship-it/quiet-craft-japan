@@ -6,6 +6,10 @@ worldwide-shipping shop introductions.
 
 Plain HTML/CSS, no build step. Publish with GitHub Pages (main branch, root).
 
+Cache busting: every page loads `style.css?v=5`. When `style.css` changes,
+bump the version number in all HTML pages (e.g. `?v=6`) so browsers fetch
+the new stylesheet instead of a cached copy.
+
 Pages: index, about, and five guides (tableware, kitchen knives, everyday
 crafts, ceramics care, gifts that ship worldwide).
 
