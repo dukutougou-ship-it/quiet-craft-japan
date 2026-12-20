@@ -145,6 +145,8 @@ article.page .lead{font-size:clamp(19px,2vw,23px);line-height:1.75;color:var(--i
 article.page figure.article-photo{margin:0 0 52px;max-width:720px}
 article.page figure.article-photo img{display:block;width:100%;aspect-ratio:16/10;
   object-fit:cover;background:var(--stone)}
+article.page figure.article-photo.square{max-width:560px}
+article.page figure.article-photo.square img{aspect-ratio:1/1}
 article.page figure.article-photo figcaption{margin-top:14px;color:var(--muted);
   font-size:12.5px;letter-spacing:.04em;line-height:1.7}
 article.page figure.article-photo figcaption span{display:block;font-size:11px;opacity:.8}

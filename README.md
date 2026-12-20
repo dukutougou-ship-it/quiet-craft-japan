@@ -6,8 +6,8 @@ worldwide-shipping shop introductions.
 
 Plain HTML/CSS, no build step. Publish with GitHub Pages (main branch, root).
 
-Cache busting: every page loads `style.css?v=10`. When `style.css` changes,
-bump the version number in all HTML pages (e.g. `?v=11`) so browsers fetch
+Cache busting: every page loads `style.css?v=11`. When `style.css` changes,
+bump the version number in all HTML pages (e.g. `?v=12`) so browsers fetch
 the new stylesheet instead of a cached copy.
 
 Pages: index, about, and five guides (tableware, kitchen knives, everyday
@@ -36,6 +36,11 @@ the same way):
 - `guide-wagasa.svg` — "Oiled paper Japanese umbrella" by Ryutaro Tsukata,
   Pexels photo 6249519:
   https://www.pexels.com/photo/oiled-paper-japanese-umbrella-6249519/
+  (no longer shown; superseded by the editor-provided photo below)
+- `guide-wagasa-underside.svg` — red and white janomegasa seen from
+  underneath, showing the bamboo ribs; photograph provided by the editor
+  (site owner) on 2026-12-20. Used in the wagasa article and the
+  guide-list thumbnail.
 - `guide-knives.svg` — "Top View of a Sharp Knife with a Pattern on the
   Blade" by Sternsteiger Stahlwaren, Pexels photo 16456676:
   https://www.pexels.com/photo/top-view-of-a-sharp-knife-with-a-pattern-on-the-blade-16456676/
@@ -50,8 +55,9 @@ The tableware, everyday-crafts and ceramics-care guide thumbnails reuse
 above.
 
 Each of the eight guide articles also shows a large photo near the top
-(some a second one in the body), reusing the same Pexels images above,
-with a caption and photo credit on the page.
+(some a second one in the body), reusing the same images above (the wagasa
+article uses the editor-provided underside photo), with a caption and
+photo credit on the page.
 
 Craft photos were resized/recompressed and embedded in SVG wrappers
 because the GitHub connector only pushes UTF-8 text files.
