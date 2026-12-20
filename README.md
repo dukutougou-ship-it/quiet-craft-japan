@@ -6,8 +6,8 @@ worldwide-shipping shop introductions.
 
 Plain HTML/CSS, no build step. Publish with GitHub Pages (main branch, root).
 
-Cache busting: every page loads `style.css?v=11`. When `style.css` changes,
-bump the version number in all HTML pages (e.g. `?v=12`) so browsers fetch
+Cache busting: every page loads `style.css?v=12`. When `style.css` changes,
+bump the version number in all HTML pages (e.g. `?v=13`) so browsers fetch
 the new stylesheet instead of a cached copy.
 
 Pages: index, about, and five guides (tableware, kitchen knives, everyday
@@ -61,3 +61,7 @@ photo credit on the page.
 
 Craft photos were resized/recompressed and embedded in SVG wrappers
 because the GitHub connector only pushes UTF-8 text files.
+
+## Being citable by AI answers
+
+Each guide opens with a visible "In short" answer, ends with a plain FAQ, and carries Article + FAQPage JSON-LD matching the visible text. `llms.txt` summarises the site and guides for AI systems, and `robots.txt` explicitly allows major AI crawlers. Keep the visible text and structured data in sync when editing a guide.
