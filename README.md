@@ -6,8 +6,8 @@ worldwide-shipping shop introductions.
 
 Plain HTML/CSS, no build step. Publish with GitHub Pages (main branch, root).
 
-Cache busting: every page loads `style.css?v=9`. When `style.css` changes,
-bump the version number in all HTML pages (e.g. `?v=10`) so browsers fetch
+Cache busting: every page loads `style.css?v=10`. When `style.css` changes,
+bump the version number in all HTML pages (e.g. `?v=11`) so browsers fetch
 the new stylesheet instead of a cached copy.
 
 Pages: index, about, and five guides (tableware, kitchen knives, everyday
@@ -48,6 +48,10 @@ the same way):
 The tableware, everyday-crafts and ceramics-care guide thumbnails reuse
 `craft-ceramics.svg`, `craft-shibori.svg` and `craft-pottery-shelf.svg`
 above.
+
+Each of the eight guide articles also shows a large photo near the top
+(some a second one in the body), reusing the same Pexels images above,
+with a caption and photo credit on the page.
 
 Craft photos were resized/recompressed and embedded in SVG wrappers
 because the GitHub connector only pushes UTF-8 text files.
