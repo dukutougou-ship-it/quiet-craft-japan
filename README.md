@@ -10,8 +10,11 @@ Cache busting: every page loads `style.css?v=12`. When `style.css` changes,
 bump the version number in all HTML pages (e.g. `?v=13`) so browsers fetch
 the new stylesheet instead of a cached copy.
 
-Pages: index, about, and five guides (tableware, kitchen knives, everyday
-crafts, ceramics care, gifts that ship worldwide).
+Pages: index, about, privacy, and eleven guides (Higo zogan, wagasa,
+tableware, kitchen knives, everyday crafts, ceramics care, buying from
+Central Europe, gifts that ship worldwide, which craft to buy first,
+how to tell real Higo zogan, and whether a paper umbrella can be used
+in the rain).
 
 ## Image credits
 
