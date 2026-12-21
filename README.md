@@ -63,7 +63,7 @@ The tableware, everyday-crafts and ceramics-care guide thumbnails reuse
 `craft-ceramics.svg`, `craft-shibori.svg` and `craft-pottery-shelf.svg`
 above.
 
-Each of the eight guide articles also shows a large photo near the top
+Each of the eleven guide articles also shows a large photo near the top
 (some a second one in the body), reusing the same images above (the wagasa
 article uses the editor-provided underside photo), with a caption and
 photo credit on the page.
