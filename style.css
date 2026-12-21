@@ -78,7 +78,7 @@ section p{max-width:640px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:56px;counter-reset:cat}
 .card{position:relative;background:var(--stone);min-height:340px;padding:34px 32px 30px;
   display:flex;flex-direction:column;counter-increment:cat;transition:background .35s ease}
-.card::before{content:"0" counter(cat);position:absolute;top:30px;right:32px;
+.card::before{content:counter(cat, decimal-leading-zero);position:absolute;top:30px;right:32px;
   font-size:11px;letter-spacing:.24em;color:var(--muted)}
 .card:nth-child(2){background:var(--paper)}
 .card:nth-child(3){background:var(--stone2)}
@@ -117,7 +117,7 @@ section p{max-width:640px}
 .articles .thumb img{display:block;width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;
   transition:transform .8s cubic-bezier(.22,.61,.21,1)}
 .articles li:hover .thumb img{transform:scale(1.04)}
-.articles li::before{content:"0" counter(guide);font-size:11px;letter-spacing:.24em;color:var(--muted)}
+.articles li::before{content:counter(guide, decimal-leading-zero);font-size:11px;letter-spacing:.24em;color:var(--muted)}
 .articles li::after{content:"\2192";font-size:20px;color:var(--accent);text-align:right;
   opacity:0;transform:translateX(-8px);transition:opacity .3s ease,transform .3s ease}
 .articles li:hover{background:var(--paper);padding-left:22px}

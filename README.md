@@ -6,8 +6,8 @@ worldwide-shipping shop introductions.
 
 Plain HTML/CSS, no build step. Publish with GitHub Pages (main branch, root).
 
-Cache busting: every page loads `style.css?v=12`. When `style.css` changes,
-bump the version number in all HTML pages (e.g. `?v=13`) so browsers fetch
+Cache busting: every page loads `style.css?v=13`. When `style.css` changes,
+bump the version number in all HTML pages (e.g. `?v=14`) so browsers fetch
 the new stylesheet instead of a cached copy.
 
 Pages: index, about, privacy, and eleven guides (Higo zogan, wagasa,
@@ -39,7 +39,7 @@ the same way):
 - `guide-wagasa.svg` — "Oiled paper Japanese umbrella" by Ryutaro Tsukata,
   Pexels photo 6249519:
   https://www.pexels.com/photo/oiled-paper-japanese-umbrella-6249519/
-  (no longer shown; superseded by the editor-provided photo below)
+  (guide-list thumbnail for the wagasa-in-rain question page)
 - `guide-wagasa-underside.svg` — red and white janomegasa seen from
   underneath, showing the bamboo ribs; photograph provided by the editor
   (site owner) on 2026-12-20. Used in the wagasa article and the
@@ -50,6 +50,12 @@ the same way):
 - `guide-shipping.svg` — "Close-up of Person Packing an Order into a
   Cardboard Box" by Kampus Production, Pexels photo 7857523:
   https://www.pexels.com/photo/close-up-of-person-packing-an-order-into-a-cardboard-box-7857523/
+- `guide-first-craft.svg` — "Selective Focus Photo Of Origami" (black
+  origami crane) by Miguel Á. Padriñán, Pexels photo 1272837:
+  https://www.pexels.com/photo/selective-focus-photo-of-origami-1272837/
+- `guide-real-higo.svg` — "Close-up of hand hammering metal in
+  workshop" by Sergei Starostin, Pexels photo 29226695:
+  https://www.pexels.com/photo/close-up-of-hand-hammering-metal-in-workshop-29226695/
 - `guide-gifts.svg` — "Brown Gift Boxes with Red Ribbon", Pexels photo
   6332412: https://www.pexels.com/photo/brown-gift-boxes-with-red-ribbon-6332412/
 
